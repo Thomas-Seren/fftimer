@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "Thermikmaschine",
+			"path": "../../Thermikmaschine"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"name": "FFTimer",
+			"path": ".."
+		},
+		{
+			"name": "Small_Tests",
+			"path": "..\\..\\..\\PlatformIO\\Projects\\Small_Tests"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.tcc": "cpp",
+			"fstream": "cpp",
+			"istream": "cpp",
+			"ostream": "cpp",
+			"sstream": "cpp",
+			"tuple": "cpp",
+			"array": "cpp"
+		}
+	}
+}
